@@ -1,0 +1,22 @@
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Packet Tracer backup / temp files
+*.pkt.bak
+*.bak
+*.tmp
+*~
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
