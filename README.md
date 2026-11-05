@@ -9,13 +9,13 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | Metric | Status |
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
-| **Current Progress** | Day 34 of 63 (~54%) |
-| **Anki Flashcard Decks** | 34 Decks |
-| **Packet Tracer Labs** | 13 Practice Labs |
+| **Current Progress** | Day 36 of 63 (~57%) |
+| **Anki Flashcard Decks** | 36 Decks |
+| **Packet Tracer Labs** | 18 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
-Progress: [█████████████████████████░░░░░░░░░░░] 34/63 Days (~54%)
+Progress: [██████████████████████████░░░░░░░░░░] 36/63 Days (~57%)
 ```
 
 ---
@@ -119,17 +119,27 @@ Progress: [███████████████████████
 ### Phase 5: Transport Layer, IPv6 & ACLs (Days 30 – 35)
 
 - [x] **Day 30**: TCP & UDP 🗂️ `Day 30 Flashcards - TCP & UDP.apkg`
-- [x] **Day 31**: IPv6 (Part 1) 🗂️ `Day 31 Flashcards - IPv6 (Part 1).apkg`
-- [x] **Day 32**: IPv6 (Part 2) 🗂️ `Day 32 Flashcards - IPv6 (Part 2).apkg`
-- [x] **Day 33**: IPv6 (Part 3) 🗂️ `Day 33 Flashcards - IPv6 (Part 3).apkg`
-- [x] **Day 34**: Standard ACLs 🗂️ `Day 34 Flashcards - Standard ACLs.apkg`
-- [ ] **Day 35**: Extended ACLs
+- [x] **Day 31**: IPv6 (Part 1)
+  - 🗂️ `Day 31 Flashcards - IPv6 (Part 1).apkg`
+  - 🧪 `Day 31 Lab - IPv6 Configuration (Part 1).pkt`
+- [x] **Day 32**: IPv6 (Part 2)
+  - 🗂️ `Day 32 Flashcards - IPv6 (Part 2).apkg`
+  - 🧪 `Day 32 Lab - IPv6 Configuration (Part 2).pkt`
+- [x] **Day 33**: IPv6 (Part 3)
+  - 🗂️ `Day 33 Flashcards - IPv6 (Part 3).apkg`
+  - 🧪 `Day 33 Lab - IPv6 Static Routes.pkt`
+- [x] **Day 34**: Standard ACLs
+  - 🗂️ `Day 34 Flashcards - Standard ACLs.apkg`
+  - 🧪 `Day 34 Lab - Standard ACLs.pkt`
+- [x] **Day 35**: Extended ACLs
+  - 🗂️ `Day 35 Flashcards - Extended ACLs.apkg`
+  - 🧪 `Day 35 Lab - Extended ACLs.pkt`
 
 ---
 
 ### Phase 6: Network Services (Days 36 – 41)
 
-- [ ] **Day 36**: CDP & LLDP
+- [x] **Day 36**: CDP & LLDP 🗂️ `Day 36 Flashcards - CDP & LLDP.apkg`
 - [ ] **Day 37**: NTP
 - [ ] **Day 38**: DNS
 - [ ] **Day 39**: DHCP
