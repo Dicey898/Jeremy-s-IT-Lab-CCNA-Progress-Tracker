@@ -9,13 +9,13 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | Metric | Status |
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
-| **Current Progress** | Day 36 of 63 (~57%) |
-| **Anki Flashcard Decks** | 36 Decks |
-| **Packet Tracer Labs** | 18 Practice Labs |
+| **Current Progress** | Day 38 of 63 (~60%) |
+| **Anki Flashcard Decks** | 38 Decks |
+| **Packet Tracer Labs** | 21 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
-Progress: [██████████████████████████░░░░░░░░░░] 36/63 Days (~57%)
+Progress: [██████████████████████░░░░░░░░░░░░░░] 38/63 Days (~60%)
 ```
 
 ---
@@ -139,9 +139,15 @@ Progress: [███████████████████████
 
 ### Phase 6: Network Services (Days 36 – 41)
 
-- [x] **Day 36**: CDP & LLDP 🗂️ `Day 36 Flashcards - CDP & LLDP.apkg`
-- [ ] **Day 37**: NTP
-- [ ] **Day 38**: DNS
+- [x] **Day 36**: CDP & LLDP
+  - 🗂️ `Day 36 Flashcards - CDP & LLDP.apkg`
+  - 🧪 `Day 36 Lab - CDP & LLDP.pkt`
+- [x] **Day 37**: NTP
+  - 🗂️ `Day 37 Flashcards - NTP.apkg`
+  - 🧪 `Day 37 Lab - NTP.pkt`
+- [x] **Day 38**: DNS
+  - 🗂️ `Day 38 Flashcards - DNS.apkg`
+  - 🧪 `Day 38 Lab - DNS.pkt`
 - [ ] **Day 39**: DHCP
 - [ ] **Day 40**: SNMP
 - [ ] **Day 41**: Syslog
