@@ -9,13 +9,13 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | Metric | Status |
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
-| **Current Progress** | Day 40 of 63 (~63%) |
-| **Anki Flashcard Decks** | 40 Decks |
-| **Packet Tracer Labs** | 23 Practice Labs |
+| **Current Progress** | Day 42 of 63 (~67%) |
+| **Anki Flashcard Decks** | 42 Decks |
+| **Packet Tracer Labs** | 25 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
-Progress: [███████████████████████░░░░░░░░░░░░░] 40/63 Days (~63%)
+Progress: [████████████████████████░░░░░░░░░░░░] 42/63 Days (~67%)
 ```
 
 ---
@@ -154,13 +154,17 @@ Progress: [███████████████████████
 - [x] **Day 40**: SNMP
   - 🗂️ `Day 40 Flashcards - SNMP.apkg`
   - 🧪 `Day 40 Lab - SNMP.pkt`
-- [ ] **Day 41**: Syslog
+- [x] **Day 41**: Syslog
+  - 🗂️ `Day 41 Flashcards - Syslog.apkg`
+  - 🧪 `Day 41 Lab - Syslog.pkt`
 
 ---
 
 ### Phase 7: QoS, Security & WAN (Days 42 – 51)
 
-- [ ] **Day 42**: QoS (Part 1)
+- [x] **Day 42**: SSH
+  - 🗂️ `Day 42 Flashcards - SSH.apkg`
+  - 🧪 `Day 42 Lab - SSH.pkt`
 - [ ] **Day 43**: QoS (Part 2)
 - [ ] **Day 44**: Security Fundamentals
 - [ ] **Day 45**: Switch Port Security
