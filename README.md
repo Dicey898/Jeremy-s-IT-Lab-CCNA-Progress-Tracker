@@ -9,13 +9,13 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | Metric | Status |
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
-| **Current Progress** | Day 42 of 63 (~67%) |
-| **Anki Flashcard Decks** | 42 Decks |
-| **Packet Tracer Labs** | 25 Practice Labs |
+| **Current Progress** | Day 43 of 63 (~68%) |
+| **Anki Flashcard Decks** | 43 Decks |
+| **Packet Tracer Labs** | 26 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
-Progress: [████████████████████████░░░░░░░░░░░░] 42/63 Days (~67%)
+Progress: [█████████████████████████░░░░░░░░░░░] 43/63 Days (~68%)
 ```
 
 ---
@@ -165,7 +165,9 @@ Progress: [███████████████████████
 - [x] **Day 42**: SSH
   - 🗂️ `Day 42 Flashcards - SSH.apkg`
   - 🧪 `Day 42 Lab - SSH.pkt`
-- [ ] **Day 43**: QoS (Part 2)
+- [x] **Day 43**: FTP & TFTP
+  - 🗂️ `Day 43 Flashcards - FTP & TFTP.apkg`
+  - 🧪 `Day 43 Lab - FTP & TFTP.pkt`
 - [ ] **Day 44**: Security Fundamentals
 - [ ] **Day 45**: Switch Port Security
 - [ ] **Day 46**: DHCP Snooping
