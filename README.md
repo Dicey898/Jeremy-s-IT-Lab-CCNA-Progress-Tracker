@@ -9,13 +9,13 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | Metric | Status |
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
-| **Current Progress** | Day 50 of 63 (~79%) |
-| **Anki Flashcard Decks** | 50 Decks |
-| **Packet Tracer Labs** | 32 Practice Labs |
+| **Current Progress** | Day 51 of 63 (~81%) |
+| **Anki Flashcard Decks** | 51 Decks |
+| **Packet Tracer Labs** | 33 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
-Progress: [█████████████████████████████░░░░░░░] 50/63 Days (~79%)
+Progress: [█████████████████████████████░░░░░░░] 51/63 Days (~81%)
 ```
 
 ---
@@ -187,7 +187,9 @@ Progress: [███████████████████████
 - [x] **Day 50**: DHCP Snooping
   - 🗂️ `Day 50 Flashcards - DHCP Snooping.apkg`
   - 🧪 `Day 50 Lab - DHCP Snooping.pkt`
-- [ ] **Day 51**: VPNs & IPsec
+- [x] **Day 51**: Dynamic ARP Inspection (DAI)
+  - 🗂️ `Day 51 Flashcards - Dynamic ARP Inspection.apkg`
+  - 🧪 `Day 51 Lab - Dynamic ARP Inspection.pkt`
 
 ---
 
