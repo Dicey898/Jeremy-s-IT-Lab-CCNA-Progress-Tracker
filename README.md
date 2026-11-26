@@ -9,13 +9,13 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | Metric | Status |
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
-| **Current Progress** | Day 55 of 63 (~87%) |
-| **Anki Flashcard Decks** | 57 Decks |
+| **Current Progress** | Day 56 of 63 (~89%) |
+| **Anki Flashcard Decks** | 58 Decks |
 | **Packet Tracer Labs** | 33 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
-Progress: [███████████████████████████████░░░░░] 55/63 Days (~87%)
+Progress: [████████████████████████████████░░░░] 56/63 Days (~89%)
 ```
 
 ---
@@ -202,7 +202,7 @@ Progress: [███████████████████████
   - 🗂️ `Day 54 (Part 2) Flashcards - Containers.apkg`
   - 🗂️ `Day 54 (Part 3) Flashcards - VRF.apkg`
 - [x] **Day 55**: Wireless Fundamentals 🗂️ `Day 55 Flashcards - Wireless Fundamentals.apkg`
-- [ ] **Day 56**: WLC Configuration
+- [x] **Day 56**: Wireless Architectures 🗂️ `Day 56 Flashcards - Wireless Architectures.apkg`
 
 ---
 
