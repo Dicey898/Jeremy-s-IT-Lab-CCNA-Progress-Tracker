@@ -9,13 +9,13 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | Metric | Status |
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
-| **Current Progress** | Day 56 of 63 (~89%) |
-| **Anki Flashcard Decks** | 58 Decks |
+| **Current Progress** | Day 57 of 63 (~90%) |
+| **Anki Flashcard Decks** | 59 Decks |
 | **Packet Tracer Labs** | 33 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
-Progress: [████████████████████████████████░░░░] 56/63 Days (~89%)
+Progress: [█████████████████████████████████░░░] 57/63 Days (~90%)
 ```
 
 ---
@@ -208,7 +208,7 @@ Progress: [███████████████████████
 
 ### Phase 9: Network Architecture, Cloud & Automation (Days 57 – 63)
 
-- [ ] **Day 57**: Network Architecture (Spine-Leaf, Two-Tier, Three-Tier, SOHO)
+- [x] **Day 57**: Wireless Security 🗂️ `Day 57 Flashcards - Wireless Security.apkg`
 - [ ] **Day 58**: Virtualization & Cloud Computing
 - [ ] **Day 59**: Network Automation & Software-Defined Networking (SDN)
 - [ ] **Day 60**: REST APIs & Data Formats (JSON, XML, YAML)
