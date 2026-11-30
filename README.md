@@ -9,13 +9,13 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | Metric | Status |
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
-| **Current Progress** | Day 59 of 63 (~94%) |
-| **Anki Flashcard Decks** | 61 Decks |
+| **Current Progress** | Day 60 of 63 (~95%) |
+| **Anki Flashcard Decks** | 63 Decks |
 | **Packet Tracer Labs** | 34 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
-Progress: [██████████████████████████████████░░] 59/63 Days (~94%)
+Progress: [██████████████████████████████████░░] 60/63 Days (~95%)
 ```
 
 ---
@@ -212,8 +212,10 @@ Progress: [███████████████████████
 - [x] **Day 58**: Wireless Configuration
   - 🗂️ `Day 58 Flashcards - Wireless Configuration.apkg`
   - 🧪 `Day 58 Lab - Wireless LANs.pkt`
-- [x] **Day 59**: Network Automation & SDN 🗂️ `Day 59 (Part 1) Flashcards - Network Automation.apkg`
-- [ ] **Day 60**: REST APIs & Data Formats (JSON, XML, YAML)
+- [x] **Day 59**: Network Automation, SDN, AI & Machine Learning
+  - 🗂️ `Day 59 (Part 1) Flashcards - Network Automation.apkg`
+  - 🗂️ `Day 59 (Part 2) Flashcards - AI & Machine Learning.apkg`
+- [x] **Day 60**: Data Formats (JSON, XML, YAML) 🗂️ `Day 60 Flashcards - JSON, XML, & YAML.apkg`
 - [ ] **Day 61**: Configuration Management (Ansible, Puppet, Chef)
 - [ ] **Day 62**: Cisco DNA Center / Catalyst Center
 - [ ] **Day 63**: Exam Preparation & Review
