@@ -10,8 +10,8 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
 | **Current Progress** | Day 62 of 63 (~98%) |
-| **Anki Flashcard Decks** | 66 Decks |
-| **Packet Tracer Labs** | 34 Practice Labs |
+| **Anki Flashcard Decks** | 68 Decks |
+| **Packet Tracer Labs** | 32 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
@@ -160,7 +160,7 @@ Progress: [███████████████████████
 
 ---
 
-### Phase 7: QoS, Security & WAN (Days 42 – 51)
+### Phase 7: Remote Access, File Transfer, NAT, QoS & L2 Security (Days 42 – 51)
 
 - [x] **Day 42**: SSH
   - 🗂️ `Day 42 Flashcards - SSH.apkg`
@@ -193,7 +193,7 @@ Progress: [███████████████████████
 
 ---
 
-### Phase 8: Wireless Networks (Days 52 – 56)
+### Phase 8: Architectures, Virtualization & Wireless Networks (Days 52 – 58)
 
 - [x] **Day 52**: LAN Architectures 🗂️ `Day 52  Flashcards - LAN Architectures.apkg`
 - [x] **Day 53**: WAN Architectures 🗂️ `Day 53 Flashcards - WAN Architectures.apkg`
@@ -203,15 +203,15 @@ Progress: [███████████████████████
   - 🗂️ `Day 54 (Part 3) Flashcards - VRF.apkg`
 - [x] **Day 55**: Wireless Fundamentals 🗂️ `Day 55 Flashcards - Wireless Fundamentals.apkg`
 - [x] **Day 56**: Wireless Architectures 🗂️ `Day 56 Flashcards - Wireless Architectures.apkg`
-
----
-
-### Phase 9: Network Architecture, Cloud & Automation (Days 57 – 63)
-
 - [x] **Day 57**: Wireless Security 🗂️ `Day 57 Flashcards - Wireless Security.apkg`
 - [x] **Day 58**: Wireless Configuration
   - 🗂️ `Day 58 Flashcards - Wireless Configuration.apkg`
   - 🧪 `Day 58 Lab - Wireless LANs.pkt`
+
+---
+
+### Phase 9: Network Automation & Exam Preparation (Days 59 – 63)
+
 - [x] **Day 59**: Network Automation, SDN, AI & Machine Learning
   - 🗂️ `Day 59 (Part 1) Flashcards - Network Automation.apkg`
   - 🗂️ `Day 59 (Part 2) Flashcards - AI & Machine Learning.apkg`
