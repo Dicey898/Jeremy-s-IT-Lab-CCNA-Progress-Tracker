@@ -9,13 +9,13 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | Metric | Status |
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
-| **Current Progress** | Day 61 of 63 (~97%) |
-| **Anki Flashcard Decks** | 65 Decks |
+| **Current Progress** | Day 62 of 63 (~98%) |
+| **Anki Flashcard Decks** | 66 Decks |
 | **Packet Tracer Labs** | 34 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
-Progress: [███████████████████████████████████░] 61/63 Days (~97%)
+Progress: [███████████████████████████████████░] 62/63 Days (~98%)
 ```
 
 ---
@@ -219,7 +219,7 @@ Progress: [███████████████████████
 - [x] **Day 61**: REST APIs & REST Authentication
   - 🗂️ `Day 61 (Part 1) Flashcards - REST APIs.apkg`
   - 🗂️ `Day 61 (Part 2) Flashcards - REST Authentication.apkg`
-- [ ] **Day 62**: Cisco DNA Center / Catalyst Center
+- [x] **Day 62**: SDN 🗂️ `Day 62 Flashcards - SDN.apkg`
 - [ ] **Day 63**: Exam Preparation & Review
 
 ---
