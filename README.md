@@ -9,13 +9,13 @@ Repository for tracking progress, flashcard decks, and Packet Tracer practice la
 | Metric | Status |
 | :--- | :--- |
 | **Course Track** | Jeremy's IT Lab CCNA 200-301 (63 Days) |
-| **Current Progress** | Day 62 of 63 (~98%) |
-| **Anki Flashcard Decks** | 68 Decks |
+| **Current Progress** | Day 63 of 63 (100%) |
+| **Anki Flashcard Decks** | 70 Decks |
 | **Packet Tracer Labs** | 32 Practice Labs |
 | **Target Exam Date** | *TBD* |
 
 ```
-Progress: [███████████████████████████████████░] 62/63 Days (~98%)
+Progress: [████████████████████████████████████] 63/63 Days (100%)
 ```
 
 ---
@@ -210,7 +210,7 @@ Progress: [███████████████████████
 
 ---
 
-### Phase 9: Network Automation & Exam Preparation (Days 59 – 63)
+### Phase 9: Network Automation & Configuration Management (Days 59 – 63)
 
 - [x] **Day 59**: Network Automation, SDN, AI & Machine Learning
   - 🗂️ `Day 59 (Part 1) Flashcards - Network Automation.apkg`
@@ -220,7 +220,9 @@ Progress: [███████████████████████
   - 🗂️ `Day 61 (Part 1) Flashcards - REST APIs.apkg`
   - 🗂️ `Day 61 (Part 2) Flashcards - REST Authentication.apkg`
 - [x] **Day 62**: SDN 🗂️ `Day 62 Flashcards - SDN.apkg`
-- [ ] **Day 63**: Exam Preparation & Review
+- [x] **Day 63**: Configuration Management (Ansible, Puppet, Chef & Terraform)
+  - 🗂️ `Day 63 (part 1) Flashcards - Ansible, Puppet, Chef.apkg`
+  - 🗂️ `Day 63 (part 2) Flashcards - Terraform.apkg`
 
 ---
 
