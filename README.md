@@ -1,6 +1,6 @@
 # 🌐 CCNA 200-301 Study Tracker & Resources
 
-Repository for tracking progress, flashcard decks, and Packet Tracer practice labs for the **Cisco CCNA 200-301** certification exam, based on **[Jeremy's IT Lab Free CCNA 200-301 Course](https://www.youtube.com/playlist?list=PLxbwE86Cz83-cgvD_p2yP_0E89vFq_q_j)**.
+Repository for tracking progress, flashcard decks, and Packet Tracer practice labs for the **Cisco CCNA 200-301** certification exam, based on **[Jeremy's IT Lab Free CCNA 200-301 Course](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ)**.
 
 ---
 
@@ -23,7 +23,7 @@ Progress: [███████████████████████
 ## 🚀 Quick Start & Study Workflow
 
 1. **Daily Video**: Watch the day's lecture on Jeremy's IT Lab.
-2. **Practice Lab**: Open the corresponding `.pkt` file in [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer) and complete the guided topology / lab exercises.
+2. **Practice Lab**: Open the corresponding `.pkt` file in [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer) and complete the guided topology / lab exercises.
 3. **Anki Flashcards**: Import the day's `.apkg` file into [Anki](https://apps.ankiweb.net/) and complete your new cards.
 4. **Daily Review**: Do your scheduled Anki reviews every single day to cement spaced repetition.
 5. **Git Tracking**: Update this tracker, log study notes, and commit your progress!
@@ -236,9 +236,9 @@ Progress: [███████████████████████
 
 ## 🔗 Useful Resources
 
-- 📺 [Jeremy's IT Lab CCNA 200-301 YouTube Playlist](https://www.youtube.com/playlist?list=PLxbwE86Cz83-cgvD_p2yP_0E89vFq_q_j)
+- 📺 [Jeremy's IT Lab CCNA 200-301 YouTube Playlist](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ)
 - 🌐 [Jeremy's IT Lab Official Website](https://www.jeremysitlab.com/)
 - 🗃️ [Anki Spaced Repetition Flashcards Software](https://apps.ankiweb.net/)
-- 💻 [Cisco Packet Tracer Free Download](https://www.netacad.com/courses/packet-tracer)
+- 💻 [Cisco Packet Tracer Free Download](https://www.netacad.com/cisco-packet-tracer)
 - 📖 [Cisco CCNA 200-301 Official Exam Topics Blueprint](https://learningnetwork.cisco.com/s/ccna-exam-topics)
 
